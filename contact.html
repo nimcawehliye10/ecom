@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Nimco Shop</title>
+  <link rel="stylesheet" href="sylr.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Nimco Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <div class="info-item">
+          <h4>📍 Address</h4>
+          <p>123 Tech Street, Digital City<br>Innovation District, 12345</p>
+        </div>
+                 <div class="info-item">
+           <h4>📧 Email</h4>
+           <p>info@nimcoshop.com<br>support@nimcoshop.com</p>
+         </div>
+        <div class="info-item">
+          <h4>📞 Phone</h4>
+          <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+        </div>
+        <div class="info-item">
+          <h4>🕒 Hours</h4>
+          <p>Monday - Friday: 9AM - 6PM<br>Saturday: 10AM - 4PM<br>Sunday: Closed</p>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <h3>Send us a Message</h3>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="general">General Inquiry</option>
+              <option value="support">Technical Support</option>
+              <option value="order">Order Status</option>
+              <option value="return">Returns & Refunds</option>
+              <option value="partnership">Partnership</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help you..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nimco Shop | All rights reserved. | Premium Shopping Experience</p>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    // Contact form handling
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const formData = new FormData(this);
+      const name = formData.get('name');
+      const email = formData.get('email');
+      const subject = formData.get('subject');
+      const message = formData.get('message');
+      
+      // Show success message (in a real app, this would send to a server)
+      alert(`Thank you for your message, ${name}! We'll get back to you at ${email} soon.`);
+      
+      // Reset form
+      this.reset();
+    });
+  </script>
+</body>
+</html> 

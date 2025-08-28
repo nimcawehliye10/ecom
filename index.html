@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nimco Shop - Premium Shopping Experience</title>
+  <link rel="stylesheet" href="sylr.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Nimco Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Nimco Shop</h2>
+    <p>Discover amazing products at unbeatable prices. Quality meets affordability!</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Category Showcase -->
+  <section class="category-showcase">
+    <h2>Shop by Category</h2>
+    <div class="category-grid">
+      <div class="category-card" onclick="window.location.href='products.html?category=kids'">
+        <img src="images/category-kids.svg" alt="Kids Category">
+        <h3>Kids</h3>
+        <p>Toys, clothes, and accessories for children</p>
+        <a href="products.html?category=kids" class="btn">Shop Kids</a>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html?category=men'">
+        <img src="images/category-men.svg" alt="Men Category">
+        <h3>Men</h3>
+        <p>Fashion, shoes, and accessories for men</p>
+        <a href="products.html?category=men" class="btn">Shop Men</a>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html?category=women'">
+        <img src="images/category-women.svg" alt="Women Category">
+        <h3>Women</h3>
+        <p>Fashion, bags, and accessories for women</p>
+        <a href="products.html?category=women" class="btn">Shop Women</a>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html?category=house'">
+        <img src="images/category-house.svg" alt="House Category">
+        <h3>House</h3>
+        <p>Furniture, decor, and kitchen items</p>
+        <a href="products.html?category=house" class="btn">Shop House</a>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html?category=electronic'">
+        <img src="images/category-electronic.svg" alt="Electronic Category">
+        <h3>Electronic</h3>
+        <p>Phones, laptops, and tech accessories</p>
+        <a href="products.html?category=electronic" class="btn">Shop Electronic</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <!-- Kids Products -->
+      <div class="product-card">
+        <img src="images/product-kids-toy.svg" alt="Toy Car Set">
+        <h3>Toy Car Set</h3>
+        <p class="price">$24.99</p>
+        <button onclick="addToCart('toy-car-set')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product1.svg" alt="Kids Headphones">
+        <h3>Kids Headphones</h3>
+        <p class="price">$19.99</p>
+        <button onclick="addToCart('kids-headphones')" class="btn">Add to Cart</button>
+      </div>
+      
+      <!-- Men Products -->
+      <div class="product-card">
+        <img src="images/product-men-shirt.svg" alt="Casual Shirt">
+        <h3>Casual Shirt</h3>
+        <p class="price">$34.99</p>
+        <button onclick="addToCart('casual-shirt')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product2.svg" alt="Men's Watch">
+        <h3>Men's Watch</h3>
+        <p class="price">$89.99</p>
+        <button onclick="addToCart('mens-watch')" class="btn">Add to Cart</button>
+      </div>
+      
+      <!-- Women Products -->
+      <div class="product-card">
+        <img src="images/product-women-dress.svg" alt="Elegant Dress">
+        <h3>Elegant Dress</h3>
+        <p class="price">$79.99</p>
+        <button onclick="addToCart('elegant-dress')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product3.svg" alt="Women's Bag">
+        <h3>Women's Bag</h3>
+        <p class="price">$59.99</p>
+        <button onclick="addToCart('womens-bag')" class="btn">Add to Cart</button>
+      </div>
+      
+      <!-- House Products -->
+      <div class="product-card">
+        <img src="images/product-house-lamp.svg" alt="Modern Lamp">
+        <h3>Modern Lamp</h3>
+        <p class="price">$44.99</p>
+        <button onclick="addToCart('modern-lamp')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product4.svg" alt="Kitchen Set">
+        <h3>Kitchen Set</h3>
+        <p class="price">$129.99</p>
+        <button onclick="addToCart('kitchen-set')" class="btn">Add to Cart</button>
+      </div>
+      
+      <!-- Electronic Products -->
+      <div class="product-card">
+        <img src="images/product-phone.svg" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p class="price">$299.99</p>
+        <button onclick="addToCart('smartphone')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product5.svg" alt="Laptop">
+        <h3>Gaming Laptop</h3>
+        <p class="price">$899.99</p>
+        <button onclick="addToCart('gaming-laptop')" class="btn">Add to Cart</button>
+      </div>
+      
+      <!-- More Products -->
+      <div class="product-card">
+        <img src="images/product6.svg" alt="Wireless Earbuds">
+        <h3>Wireless Earbuds</h3>
+        <p class="price">$45.99</p>
+        <button onclick="addToCart('wireless-earbuds')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product7.svg" alt="Gaming Mouse">
+        <h3>Gaming Mouse</h3>
+        <p class="price">$59.99</p>
+        <button onclick="addToCart('gaming-mouse')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product8.svg" alt="Mechanical Keyboard">
+        <h3>Mechanical Keyboard</h3>
+        <p class="price">$129.99</p>
+        <button onclick="addToCart('mechanical-keyboard')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product9.svg" alt="Webcam HD">
+        <h3>Webcam HD</h3>
+        <p class="price">$69.99</p>
+        <button onclick="addToCart('webcam-hd')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product10.svg" alt="USB-C Hub">
+        <h3>USB-C Hub</h3>
+        <p class="price">$39.99</p>
+        <button onclick="addToCart('usb-c-hub')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product11.svg" alt="Wireless Charger">
+        <h3>Wireless Charger</h3>
+        <p class="price">$24.99</p>
+        <button onclick="addToCart('wireless-charger')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product12.svg" alt="Laptop Stand">
+        <h3>Laptop Stand</h3>
+        <p class="price">$29.99</p>
+        <button onclick="addToCart('laptop-stand')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product1.svg" alt="Premium Headphones">
+        <h3>Premium Headphones</h3>
+        <p class="price">$89.99</p>
+        <button onclick="addToCart('premium-headphones')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product2.svg" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p class="price">$149.99</p>
+        <button onclick="addToCart('smart-watch')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product3.svg" alt="Wireless Speaker">
+        <h3>Wireless Speaker</h3>
+        <p class="price">$79.99</p>
+        <button onclick="addToCart('wireless-speaker')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product4.svg" alt="Gaming Mouse">
+        <h3>Gaming Mouse</h3>
+        <p class="price">$59.99</p>
+        <button onclick="addToCart('gaming-mouse')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product5.svg" alt="Bluetooth Earbuds">
+        <h3>Bluetooth Earbuds</h3>
+        <p class="price">$45.99</p>
+        <button onclick="addToCart('bluetooth-earbuds')" class="btn">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/product6.svg" alt="Portable Charger">
+        <h3>Portable Charger</h3>
+        <p class="price">$34.99</p>
+        <button onclick="addToCart('portable-charger')" class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nimco Shop | All rights reserved. | Premium Shopping Experience</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>
